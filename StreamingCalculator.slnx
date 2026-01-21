@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StreamingCalculator.vcxproj" Id="676756e5-17be-40db-8eb5-69dff304a61f" />
+</Solution>
